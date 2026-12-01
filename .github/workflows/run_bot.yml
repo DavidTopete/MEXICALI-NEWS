@@ -2,10 +2,10 @@ name: Run Mexicali News Bot
 
 on:
   schedule:
-    # 04:17 AM Mexicali = 11:17 UTC cuando Mexicali está en UTC-7.
-    # Se usa el minuto :17 para reducir retrasos de GitHub Actions
+    # 01:57 AM San Luis Río Colorado (UTC-7) = 08:57 UTC
+    # Se usa el minuto :57 para reducir retrasos de GitHub Actions
     # que suelen ocurrir al inicio de cada hora.
-    - cron: '17 11 * * *'
+    - cron: '57 8 * * *'
 
   # Permite ejecutar manualmente desde GitHub Actions
   workflow_dispatch:
